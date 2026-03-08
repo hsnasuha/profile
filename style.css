@@ -1,0 +1,60 @@
+body {
+    background-color: #fffafb; /* Latar belakang pink yang sangat lembut */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    color: #4a4a4a;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    text-align: center;
+    max-width: 400px;
+    border: 1px solid #ffe4e9;
+}
+
+h1 {
+    color: #d4a373; /* Warna emas/rose gold profesional */
+    letter-spacing: 2px;
+    margin-bottom: 0;
+}
+
+.tagline {
+    font-size: 0.9rem;
+    color: #ffb7c5; /* Warna pink lembut */
+    font-weight: bold;
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+h2, h3 {
+    color: #555;
+    border-bottom: 2px solid #fff0f3;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #fff0f3;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 0.9rem;
+}
+
+footer {
+    margin-top: 20px;
+    font-size: 0.8rem;
+    color: #bbb;
+}
